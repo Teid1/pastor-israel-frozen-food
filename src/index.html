@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pastor Israel Frozen Food</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5fbff;
+overflow-x:hidden;
+color:#081b33;
+}
+
+a{
+text-decoration:none;
+}
+
+:root{
+--navy:#031b42;
+--blue:#0067d8;
+--sky:#00b8ff;
+--ice:#eaf8ff;
+--green:#25D366;
+--text:#122b45;
+--muted:#5f7287;
+}
+
+/* TOP BAR */
+
+.topbar{
+background:#031b42;
+color:white;
+padding:12px 7%;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+font-weight:700;
+}
+
+/* NAV */
+
+.navbar{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(255,255,255,.92);
+backdrop-filter:blur(18px);
+padding:14px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 15px 40px rgba(0,50,120,.08);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:900;
+font-size:20px;
+color:var(--navy);
+line-height:1.05;
+}
+
+.logo img{
+width:68px;
+height:68px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,103,216,.22);
+}
+
+.navlinks{
+display:flex;
+gap:22px;
+align-items:center;
+}
+
+.navlinks a{
+color:var(--text);
+font-weight:850;
+}
+
+.order-btn{
+background:linear-gradient(135deg,#0067d8,#00b8ff);
+padding:12px 18px;
+border-radius:999px;
+color:white !important;
+}
+
+/* HERO */
+
+.hero{
+padding:70px 7% 90px;
+display:grid;
+grid-template-columns:1.05fr .95fr;
+gap:50px;
+align-items:center;
+background:
+radial-gradient(circle at top right, rgba(0,183,255,.18), transparent 28%),
+linear-gradient(180deg,#ffffff,#eef8ff);
+}
+
+.hero-card{
+background:white;
+padding:48px;
+border-radius:42px;
+box-shadow:0 35px 100px rgba(0,60,150,.12);
+}
+
+.tag{
+display:inline-block;
+padding:11px 16px;
+border-radius:999px;
+background:#eaf8ff;
+color:#0067d8;
+font-weight:900;
+font-size:12px;
+letter-spacing:1px;
+margin-bottom:24px;
+}
+
+.hero h1{
+font-size:clamp(48px,7vw,85px);
+line-height:.94;
+letter-spacing:-3px;
+color:var(--navy);
+margin-bottom:24px;
+}
+
+.hero h1 span{
+color:var(--blue);
+}
+
+.hero p{
+font-size:18px;
+line-height:1.9;
+color:var(--muted);
+max-width:680px;
+}
+
+.hero-buttons{
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+margin-top:32px;
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:16px 24px;
+border-radius:999px;
+font-weight:900;
+transition:.25s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.btn-green{
+background:#25D366;
+color:white;
+box-shadow:0 18px 45px rgba(37,211,102,.28);
+}
+
+.btn-dark{
+background:#031b42;
+color:white;
+}
+
+.hero-image{
+position:relative;
+border-radius:42px;
+overflow:hidden;
+box-shadow:0 35px 100px rgba(0,60,150,.18);
+}
+
+.hero-image img{
+width:100%;
+height:560px;
+object-fit:cover;
+display:block;
+}
+
+.float-box{
+position:absolute;
+left:22px;
+right:22px;
+bottom:22px;
+background:rgba(3,27,66,.84);
+padding:20px;
+border-radius:24px;
+backdrop-filter:blur(18px);
+color:white;
+}
+
+.float-box h3{
+font-size:26px;
+margin-bottom:8px;
+}
+
+/* TRUST */
+
+.trust{
+margin:-40px 7% 0;
+position:relative;
+z-index:5;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+
+.trust-card{
+background:white;
+padding:22px;
+border-radius:28px;
+box-shadow:0 20px 70px rgba(0,60,150,.12);
+}
+
+.trust-card h3{
+color:var(--blue);
+margin-bottom:8px;
+font-size:20px;
+}
+
+.trust-card p{
+color:var(--muted);
+line-height:1.7;
+}
+
+/* GENERAL */
+
+section{
+padding:95px 7%;
+}
+
+.head{
+text-align:center;
+max-width:800px;
+margin:0 auto 50px;
+}
+
+.head span{
+color:var(--blue);
+font-weight:900;
+letter-spacing:2px;
+font-size:13px;
+text-transform:uppercase;
+}
+
+.head h2{
+font-size:clamp(34px,5vw,58px);
+color:var(--navy);
+margin-top:10px;
+line-height:1.05;
+}
+
+.head p{
+margin-top:14px;
+line-height:1.8;
+color:var(--muted);
+}
+
+/* ABOUT */
+
+.about-wrap{
+display:grid;
+grid-template-columns:.95fr 1.05fr;
+gap:32px;
+align-items:center;
+}
+
+.about-img img{
+width:100%;
+height:500px;
+object-fit:cover;
+border-radius:38px;
+box-shadow:0 30px 90px rgba(0,60,150,.14);
+}
+
+.about-text{
+background:linear-gradient(135deg,#031b42,#0067d8);
+padding:42px;
+border-radius:38px;
+color:white;
+box-shadow:0 30px 90px rgba(0,60,150,.18);
+}
+
+.about-text h3{
+font-size:36px;
+margin-bottom:16px;
+}
+
+.about-text p{
+line-height:1.9;
+margin-bottom:14px;
+color:#eaf8ff;
+}
+
+.checks{
+display:grid;
+gap:12px;
+margin-top:20px;
+}
+
+.checks div{
+background:rgba(255,255,255,.13);
+padding:14px 16px;
+border-radius:16px;
+font-weight:800;
+}
+
+/* PRODUCTS */
+
+.products{
+background:#f7fbff;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+gap:26px;
+}
+
+.product{
+background:white;
+padding:16px;
+border-radius:34px;
+box-shadow:0 22px 70px rgba(0,60,150,.11);
+transition:.25s;
+}
+
+.product:hover{
+transform:translateY(-8px);
+}
+
+.product img{
+width:100%;
+height:240px;
+object-fit:cover;
+border-radius:24px;
+margin-bottom:16px;
+}
+
+.product h3{
+color:var(--navy);
+font-size:24px;
+margin-bottom:8px;
+}
+
+.product p{
+line-height:1.75;
+color:var(--muted);
+margin-bottom:15px;
+}
+
+.product a{
+color:var(--blue);
+font-weight:900;
+}
+
+/* WHY */
+
+.why{
+background:
+linear-gradient(135deg,rgba(3,27,66,.98),rgba(0,103,216,.9)),
+url("images/prawns.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.why .head h2,
+.why .head p{
+color:white;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:24px;
+}
+
+.why-box{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(22px);
+padding:32px;
+border-radius:32px;
+border:1px solid rgba(255,255,255,.16);
+}
+
+.why-box h3{
+font-size:24px;
+margin-bottom:12px;
+color:#c9f2ff;
+}
+
+.why-box p{
+line-height:1.8;
+color:#eaf8ff;
+}
+
+/* BIG TIKTOK */
+
+.tiktok{
+background:
+linear-gradient(135deg,#02152d,#0057b8,#00b8ff);
+color:white;
+}
+
+.tiktok .head h2,
+.tiktok .head p{
+color:white;
+}
+
+.tiktok-giant{
+margin-top:40px;
+display:grid;
+grid-template-columns:.8fr 1.2fr;
+gap:28px;
+align-items:stretch;
+}
+
+.tiktok-left{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(22px);
+border:1px solid rgba(255,255,255,.18);
+border-radius:38px;
+padding:42px;
+box-shadow:0 30px 90px rgba(0,0,0,.22);
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.tiktok-left h3{
+font-size:42px;
+margin-bottom:18px;
+color:#ffffff;
+}
+
+.tiktok-left p{
+color:#eaf8ff;
+line-height:1.9;
+margin-bottom:25px;
+font-size:17px;
+}
+
+.tiktok-right{
+background:white;
+border-radius:38px;
+padding:22px;
+min-height:760px;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 35px 100px rgba(0,0,0,.25);
+}
+
+.tiktok-right blockquote{
+width:100% !important;
+max-width:100% !important;
+}
+
+/* CONTACT */
+
+.contact{
+background:
+linear-gradient(135deg,rgba(3,27,66,.95),rgba(0,103,216,.78)),
+url("images/fish.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.contact-wrap{
+display:grid;
+grid-template-columns:.9fr 1.1fr;
+gap:26px;
+}
+
+.contact-card{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(22px);
+padding:38px;
+border-radius:34px;
+border:1px solid rgba(255,255,255,.16);
+}
+
+.contact-card h2{
+font-size:36px;
+margin-bottom:18px;
+}
+
+.contact-card p{
+line-height:1.9;
+margin-bottom:10px;
+color:#eaf8ff;
+}
+
+.field{
+background:rgba(255,255,255,.14);
+padding:16px;
+border-radius:16px;
+margin-bottom:12px;
+font-weight:700;
+}
+
+/* FOOTER */
+
+footer{
+background:#020d1d;
+color:#dff7ff;
+text-align:center;
+padding:28px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.topbar,
+.navbar{
+flex-direction:column;
+text-align:center;
+gap:12px;
+}
+
+.navlinks{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero,
+.about-wrap,
+.contact-wrap,
+.tiktok-giant{
+grid-template-columns:1fr;
+}
+
+.trust{
+grid-template-columns:1fr;
+}
+
+.hero-card{
+padding:34px;
+}
+
+.hero-image img{
+height:340px;
+}
+
+.about-img img{
+height:340px;
+}
+
+.tiktok-right{
+min-height:620px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div>📍 Ijora Olopa Fishery Market, behind Nepa office</div>
+<div>📞 07043629637 | WhatsApp: 08091469114</div>
+</div>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="images/logo.png" alt="Logo">
+<div>
+Pastor Israel<br>
+Frozen Food
+</div>
+</div>
+
+<nav class="navlinks">
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#tiktok">TikTok</a>
+<a href="#contact">Contact</a>
+
+<a class="order-btn"
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20place%20an%20order.%20Please%20send%20me%20today%27s%20available%20products%2C%20prices%20and%20delivery%20details."
+target="_blank">
+
+Order Now
+
+</a>
+
+</nav>
+
+</header>
+
+<main class="hero">
+
+<div class="hero-card">
+
+<span class="tag">
+Fresh • Frozen • Delivered
+</span>
+
+<h1>
+Pastor Israel
+<span>Frozen Food</span>
+</h1>
+
+<p>
+Quality frozen foods for homes, restaurants,
+caterers and bulk buyers. We sell turkey,
+chicken parts, gizzard, fish, prawns,
+shrimps, octopus, calamari and lobster
+with direct WhatsApp ordering.
+</p>
+
+<div class="hero-buttons">
+
+<a class="btn btn-green"
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20place%20an%20order.%20Please%20send%20me%20today%27s%20available%20products%2C%20prices%20and%20delivery%20details."
+target="_blank">
+
+💬 Order on WhatsApp
+
+</a>
+
+<a class="btn btn-dark" href="#products">
+View Products
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/fish.jpg" alt="Frozen fish">
+
+<div class="float-box">
+<h3>Premium Frozen Stock</h3>
+<p>
+Fresh fish, seafood, turkey and chicken
+ready for homes and businesses.
+</p>
+</div>
+
+</div>
+
+</main>
+
+<div class="trust">
+
+<div class="trust-card">
+<h3>Fresh Stock</h3>
+<p>Well-preserved frozen products.</p>
+</div>
+
+<div class="trust-card">
+<h3>Wide Range</h3>
+<p>Fish, poultry and seafood available.</p>
+</div>
+
+<div class="trust-card">
+<h3>WhatsApp Orders</h3>
+<p>No cart stress, just direct messaging.</p>
+</div>
+
+<div class="trust-card">
+<h3>Delivery</h3>
+<p>Home delivery available for customers.</p>
+</div>
+
+</div>
+
+<section id="about">
+
+<div class="head">
+<span>About Us</span>
+<h2>Frozen food supply made simple.</h2>
+<p>
+Customers message directly on WhatsApp
+with a default order message already filled.
+</p>
+</div>
+
+<div class="about-wrap">
+
+<div class="about-img">
+<img src="images/salmon.jpg">
+</div>
+
+<div class="about-text">
+
+<h3>Freshness from market to your kitchen.</h3>
+
+<p>
+Pastor Israel Frozen Food operates from
+Ijora Olopa Fishery Market behind Nepa office.
+</p>
+
+<p>
+We supply fish, poultry and seafood
+for homes, restaurants and bulk buyers.
+</p>
+
+<div class="checks">
+
+<div>✓ Turkey, chicken parts and gizzard</div>
+<div>✓ Tilapia, croaker, Simon fish and more</div>
+<div>✓ Prawns, shrimps, octopus and lobster</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="products" id="products">
+
+<div class="head">
+<span>Products</span>
+<h2>Available frozen food categories</h2>
+<p>
+Each category opens WhatsApp with
+a ready-made order message.
+</p>
+</div>
+
+<div class="product-grid">
+
+<div class="product">
+
+<img src="images/fish.jpg">
+
+<h3>Fresh Fish</h3>
+
+<p>
+Tilapia, owere, croaker,
+Simon fish, barracuda and chinonose.
+</p>
+
+<a
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20order%20fresh%20fish.%20Please%20send%20available%20options%20and%20prices."
+target="_blank">
+
+Order Fish →
+
+</a>
+
+</div>
+
+<div class="product">
+
+<img src="images/smoked_fish.jpg">
+
+<h3>Turkey & Chicken</h3>
+
+<p>
+Turkey, chicken parts and gizzard
+available for homes and restaurants.
+</p>
+
+<a
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20order%20turkey%20or%20chicken.%20Please%20send%20prices."
+target="_blank">
+
+Order Poultry →
+
+</a>
+
+</div>
+
+<div class="product">
+
+<img src="images/salmon.jpg">
+
+<h3>Seafood</h3>
+
+<p>
+Prawns, shrimps,
+octopus, calamari and lobster.
+</p>
+
+<a
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20order%20seafood.%20Please%20send%20prices."
+target="_blank">
+
+Order Seafood →
+
+</a>
+
+</div>
+
+<div class="product">
+
+<img src="images/prawns.jpg">
+
+<h3>Home Delivery</h3>
+
+<p>
+Delivery options available
+depending on customer location.
+</p>
+
+<a
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20home%20delivery.%20Please%20confirm%20delivery%20options."
+target="_blank">
+
+Ask Delivery →
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<div class="head">
+<span>Why Choose Us</span>
+<h2>Quality, speed and direct ordering.</h2>
+<p>
+Professional frozen food supply with
+easy WhatsApp communication.
+</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-box">
+<h3>Fresh Quality</h3>
+<p>
+Products are handled and preserved properly.
+</p>
+</div>
+
+<div class="why-box">
+<h3>No Cart Stress</h3>
+<p>
+Customers click WhatsApp and message directly.
+</p>
+</div>
+
+<div class="why-box">
+<h3>Delivery Support</h3>
+<p>
+Home delivery available depending on location.
+</p>
+</div>
+
+<div class="why-box">
+<h3>TikTok Videos</h3>
+<p>
+Customers can view more product videos.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="tiktok" id="tiktok">
+
+<div class="head">
+<span>TikTok</span>
+<h2>Watch More Product Videos</h2>
+<p>
+See fresh stock updates, seafood videos
+and frozen food displays on TikTok.
+</p>
+</div>
+
+<div class="tiktok-giant">
+
+<div class="tiktok-left">
+
+<h3>@olatunde0010</h3>
+
+<p>
+Follow Pastor Israel Frozen Food on TikTok
+to see more product videos, fresh fish stock,
+seafood displays, turkey, chicken parts
+and delivery updates.
+</p>
+
+<a class="btn btn-green"
+href="https://www.tiktok.com/@olatunde0010"
+target="_blank">
+
+Open TikTok Page
+
+</a>
+
+</div>
+
+<div class="tiktok-right">
+
+<blockquote
+class="tiktok-embed"
+cite="https://www.tiktok.com/@olatunde0010"
+data-unique-id="olatunde0010"
+data-embed-type="creator"
+style="max-width:100%; min-width:100%;">
+
+<section>
+
+<a target="_blank"
+href="https://www.tiktok.com/@olatunde0010">
+
+@olatunde0010
+
+</a>
+
+</section>
+
+</blockquote>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div class="contact-wrap">
+
+<div class="contact-card">
+
+<h2>Contact Us</h2>
+
+<p>
+<b>Location:</b>
+Ijora Olopa Fishery Market,
+behind Nepa office
+</p>
+
+<p>
+<b>Opening Hours:</b>
+Monday - Saturday,
+8:00 AM - 6:00 PM
+</p>
+
+<p><b>WhatsApp:</b> 08091469114</p>
+<p><b>Call:</b> 07043629637</p>
+<p><b>TikTok:</b> @olatunde0010</p>
+
+</div>
+
+<div class="contact-card">
+
+<h2>Quick Order</h2>
+
+<div class="field">
+Product needed:
+fish, turkey, chicken, prawns or seafood
+</div>
+
+<div class="field">
+Quantity:
+customer enters quantity on WhatsApp
+</div>
+
+<div class="field">
+Delivery location:
+customer shares address
+</div>
+
+<a class="btn btn-green"
+href="https://wa.me/2348091469114?text=Hello%20Pastor%20Israel%20Frozen%20Food%2C%20I%20want%20to%20place%20an%20order.%20Please%20send%20me%20today%27s%20available%20products%2C%20prices%20and%20delivery%20details."
+target="_blank">
+
+Send WhatsApp Order
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Pastor Israel Frozen Food.
+Premium frozen foods and seafood supply.
+</footer>
+
+<script async src="https://www.tiktok.com/embed.js"></script>
+
+</body>
+</html>

@@ -11,3 +11,26 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.tiktok-premium {
+  background: linear-gradient(135deg, #020b18, #003f88, #0077cc);
+  color: white;
+  text-align: center;
+}
+
+.tiktok-premium .section-head p {
+  color: #dbeafe;
+  margin-top: 12px;
+}
+
+.tiktok-frame {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 22px;
+  border-radius: 36px;
+  background: rgba(255,255,255,.12);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: 0 35px 90px rgba(0,0,0,.35);
+  display: flex;
+  justify-content: center;
+}
